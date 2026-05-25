@@ -1,0 +1,20 @@
+# Java
+movie-reservation-system/target/
+movie-reservation-system/.mvn/
+movie-reservation-system/.classpath
+movie-reservation-system/.project
+movie-reservation-system/.settings/
+movie-reservation-system/*.txt
+movie-reservation-system/bin/
+
+# Node
+client/node_modules/
+client/dist/
+client/.env*
+client/*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.DS_Store
