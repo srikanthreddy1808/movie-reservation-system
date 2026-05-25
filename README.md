@@ -17,7 +17,8 @@ CineReserve is a premium, production-quality movie booking application built wit
 - **Icons**: Lucide React
 - **HTTP Client**: Axios
 - **Routing**: React Router DOM
-
+### Test
+- http://localhost:5173
 ---
 
 ## ✨ Features
